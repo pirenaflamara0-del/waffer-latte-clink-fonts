@@ -1,8 +1,7 @@
-Copyright (c) 2011 by Sorkin Type Co (www.sorkintype.com),
-with Reserved Font Name "Basic".
+Copyright © 2026 Kazzaeo.
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://openfontlicense.org/
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------
@@ -55,13 +54,13 @@ Version, except to acknowledge the contribution(s) or with their explicit
 permission.
 5) The Font Software, modified or unmodified, in part or in whole, must be
 distributed entirely under this license. The requirement for fonts to remain
-under this license does not apply to any document created using the fonts or
-their derivatives.
+under this license does not apply to any document created using the fonts
+or their derivatives.
 TERMINATION
 This license becomes null and void if any of the above conditions are not met.
 DISCLAIMER
 THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
 OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
 COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
